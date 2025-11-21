@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* styles/globals.css */
+:root {
+  --bg: #fff;
+  --fg: #222;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #222;
+    --fg: #fff;
+  }
+}
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
